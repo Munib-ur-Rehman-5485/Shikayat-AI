@@ -1,0 +1,6 @@
+{
+  "name": "ShikayatAI",
+  "description": "AI Grievance Intelligence System for university complaint intake, classification, priority scoring, duplicate detection, routing, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
